@@ -1,0 +1,5 @@
+Mumbai 20400000
+Delhi 19000000
+Bangalore 12000000
+Chennai 10000000
+Kolkata 15000000

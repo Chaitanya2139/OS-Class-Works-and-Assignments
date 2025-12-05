@@ -1,0 +1,6 @@
+ls - list directory
+cd - change directory
+mkdir - make directory
+cat - show file content
+rm - remove filetouch - create a file
+pwd - show current path
